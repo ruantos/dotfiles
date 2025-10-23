@@ -1,0 +1,10 @@
+.luarc.json
+JetBrains/
+btop/
+dconf/
+libfm/
+mimeapps.list
+pcmanfm/
+pulse/
+user-dirs.dirs
+user-dirs.locale

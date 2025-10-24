@@ -18,12 +18,14 @@ return {
 
     {
         'neovim/nvim-lspconfig',
+        dependencies = { 'saghen/blink.cmp' },
 
         config = function()
-            vim.lsp.config.lua_ls = {}
-            vim.lsp.config.pyright = {}
-            vim.lsp.config.jdtls = {}
-            vim.lsp.config.tsserver = {}
+            local capabilities = require('blink.cmp').get_lsp_capabilities()
+            vim.lsp.config.lua_ls = { capabilities = capabilities }
+            vim.lsp.config.pyright = { capabilities = capabilities }
+            vim.lsp.config.jdtls = { capabilities = capabilities }
+            vim.lsp.config.tsserver = { capabilities = capabilities }
 
             -- Enable servers
             vim.lsp.enable('lua_ls')

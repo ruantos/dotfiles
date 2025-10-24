@@ -8,4 +8,5 @@ return {
     require('plugins.netrw'),
     require('plugins.autoclose'),
     require('plugins.transparent'),
+    require('plugins.blink'),
 }
